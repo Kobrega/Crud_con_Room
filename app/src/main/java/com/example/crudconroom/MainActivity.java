@@ -45,10 +45,10 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void loadTasks() {
-        // 2. Pedir los datos directamente al controlador
+
         List<Task> tasks = controller.getAllTasks();
 
-        // 3. Configurar el adaptador
+
         TaskAdapter adapter = new TaskAdapter(tasks, task -> {
             Intent intent = new Intent(MainActivity.this, AddEditTaskActivity.class);
             intent.putExtra("task_id", Task.getId());

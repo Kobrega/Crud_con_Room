@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Crud con Room</string>
+    <string name="agregar_task">agregar task</string>
+    <string name="task_title">Título de la tarea</string>
+    <string name="task_description">Descripción de la tarea</string>
+    <string name="add_task">Agregar tarea</string>
+    <string name="update_task">Actualizar tarea</string>
+    <string name="task_complete">Completada</string>
+</resources>
